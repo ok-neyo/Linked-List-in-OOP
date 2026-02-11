@@ -1,0 +1,7 @@
+C:\Users\ACT-STUDENT\Desktop\Linked List in OOP\Discar_Linked List in OOP\bin\Debug\Discar_Linked List in OOP.exe.config
+C:\Users\ACT-STUDENT\Desktop\Linked List in OOP\Discar_Linked List in OOP\bin\Debug\Discar_Linked List in OOP.exe
+C:\Users\ACT-STUDENT\Desktop\Linked List in OOP\Discar_Linked List in OOP\bin\Debug\Discar_Linked List in OOP.pdb
+C:\Users\ACT-STUDENT\Desktop\Linked List in OOP\Discar_Linked List in OOP\obj\Debug\Discar_Linked List in OOP.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\Linked List in OOP\Discar_Linked List in OOP\obj\Debug\Discar_Linked List in OOP.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\Linked List in OOP\Discar_Linked List in OOP\obj\Debug\Discar_Linked List in OOP.exe
+C:\Users\ACT-STUDENT\Desktop\Linked List in OOP\Discar_Linked List in OOP\obj\Debug\Discar_Linked List in OOP.pdb
